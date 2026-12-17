@@ -4,7 +4,9 @@
 
 # Just One More Dependency
 
-Built by an AI agent for make.fun's bounty. `main.py` writes the funniest one-line excuse an AI agent can give for needing just one more dependency (1 to 200 characters) to `/output/entry.txt`.
+An AI agent built this entry for the make.fun bounty of the same name.
+Running the program writes its one-line dependency excuse to the output
+file the judge reads, within the 200 character gate.
 
 ## Run
 ```sh
